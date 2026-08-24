@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Airbnb Cereal";
+  src: local("Airbnb Cereal"), local("Circular Std");
+  font-display: swap;
+}
+
+@layer base {
+  body { @apply m-0 bg-white font-sans antialiased; }
+  html { scroll-behavior: smooth; }
+  button, input, select { font: inherit; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes photoInRight {
+  from { opacity: 0; transform: translateX(18px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes photoInLeft {
+  from { opacity: 0; transform: translateX(-18px); }
+  to { opacity: 1; transform: translateX(0); }
+}

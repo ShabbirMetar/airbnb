@@ -1,0 +1,29 @@
+# Backend
+server/.env
+server/target/
+server/*.class
+server/.mvn/
+
+# Frontend
+client/node_modules/
+client/dist/
+client/.env
+node_modules/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+#prompts 
+prompt.txt
+
+#agent.md
+AGENTS.md
+
+#architecture pdf
+clone-architecture.pdf
